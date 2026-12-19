@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/0b6f95ed-42e4-4c6f-84fc-8c86b5270898" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/2a60a370-8e13-40ba-884c-5d874c55576e" />
-  <img alt="banner" src="https://github.com/user-attachments/assets/a33221dc-c541-48b1-a30a-7097e0ae9c56">
-</picture>
+![Image](https://i.pinimg.com/1200x/fd/9f/47/fd9f475a6b52e6b22cbb7ab40268a76a.jpg)
 
 # Hi, I'm Somnath 👋
 
@@ -15,6 +11,7 @@
 
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
