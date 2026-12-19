@@ -1,11 +1,11 @@
 ![Image](https://i.pinimg.com/1200x/fd/9f/47/fd9f475a6b52e6b22cbb7ab40268a76a.jpg)
 
-# Hi, I'm Somnath 👋
+# Hi, I'm Somnath 
 
-•🎓 BTech CSE Student from Bihar, India.<br>
-•💻 Focused on coding, problem solving, and growth.<br>
-•🌱 Currently learning C++, DSA, and development basics.<br>
-•📈 Building skills through consistent practice.
+• BTech CSE Student from Bihar, India.<br>
+• Focused on coding, problem solving, and growth.<br>
+• Currently learning C++, DSA, and development basics.<br>
+• Building skills through consistent practice.
 
 ## 🛠️ Languages & Tools
 
